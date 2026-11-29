@@ -108,4 +108,6 @@
 3. ThreadPoolExecutor example 
 4. Race Condition example & solution
 5. ReentrantLockCounter example
+6. Create thread using Thread class
+7. Create thread using Runnable interface
 
