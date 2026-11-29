@@ -102,4 +102,5 @@
 24. Find top 2 highest count of word in a sentence with sorting
 25. Find top 2 highest count of word in a sentence without sorting
 
-
+# Thread Questions:
+1. Thread life cycle
