@@ -111,3 +111,8 @@
 6. Create thread using Thread class
 7. Create thread using Runnable interface
 
+# LinkedList Questions:
+1. Create Singaly List [create, display, insertAtStart, insertaAtEnd, reverse, search]
+
+
+
