@@ -63,6 +63,7 @@
 54. Find the third-largest distinct element in an array using loop
 55. Find the First Missing Positive Number using loop
 56. Remove Duplicates from an Array using set
+57. Count the frequency of each element in an array using loop
 
 # Stream Questions:
 1. Find the Duplicate character in String
