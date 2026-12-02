@@ -61,6 +61,7 @@
 52. Two Sum Problem and find the indices of it
 53. Find Maximum and Minimum Elements in an Array
 54. Find the third-largest distinct element in an array using loop
+55. Find the First Missing Positive Number using loop
 
 # Stream Questions:
 1. Find the Duplicate character in String
