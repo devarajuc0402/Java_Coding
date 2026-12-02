@@ -66,6 +66,7 @@
 57. Count the frequency of each element in an array using loop
 58. Find the Common Elements Between Two Arrays using set
 59. Find the union of two arrays using set
+60. Find the intersection of two arrays using set
 
 # Stream Questions:
 1. Find the Duplicate character in String
