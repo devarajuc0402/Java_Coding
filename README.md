@@ -62,6 +62,7 @@
 53. Find Maximum and Minimum Elements in an Array
 54. Find the third-largest distinct element in an array using loop
 55. Find the First Missing Positive Number using loop
+56. Remove Duplicates from an Array using set
 
 # Stream Questions:
 1. Find the Duplicate character in String
