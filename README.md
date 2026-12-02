@@ -67,6 +67,7 @@
 58. Find the Common Elements Between Two Arrays using set
 59. Find the union of two arrays using set
 60. Find the intersection of two arrays using set
+61. Find the pair with the given difference
 
 # Stream Questions:
 1. Find the Duplicate character in String
