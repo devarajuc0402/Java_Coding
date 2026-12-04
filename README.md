@@ -69,6 +69,7 @@
 60. Find the intersection of two arrays using set
 61. Find the pair with the given difference
 62. Find the longest consecutive sequence in an array using set
+63. Find the maximum sum of a pair in an array using map
 
 # Stream Questions:
 1. Find the Duplicate character in String
