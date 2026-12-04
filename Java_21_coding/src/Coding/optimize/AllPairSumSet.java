@@ -8,22 +8,15 @@ public class AllPairSumSet {
 
 	public static void main(String[] args) {
 		
-//		int[] arr = {2, 7, 11, 15, 3, 6, 4, 5};
-//		int k = 9;
-		int[] arr = {1, 5, 7, -1, 5};
-		int k = 6;
+		int[] arr = {2, 7, 11, 15, 3, 6, 4, 5};
+		int k = 9;
+//		int[] arr = {1, 5, 7, -1, 5};
+//		int k = 6;
 		System.out.println("arr: "+Arrays.toString(arr));
 		System.out.println("k: "+k);
 		
 		Set<Integer> set = new HashSet<Integer>();
 		Set<String> res = new HashSet<String>();
-		
-		for(int i=0;i<arr.length;i++) {
-			
-			int temp = arr[i];
-			
-			set.add(temp);
-		}
 		
 		for(int i=0;i<arr.length;i++) {
 			
@@ -35,6 +28,7 @@ public class AllPairSumSet {
 				int second = Math.max(temp, comp);
 				res.add("("+first+", "+second+")");
 			}
+			set.add(temp);
 		}
 		
 		System.out.println(set);
