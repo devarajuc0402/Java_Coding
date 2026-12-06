@@ -72,6 +72,7 @@
 63. Find the maximum sum of a pair in an array using loop
 64. Find all pairs whose sum equals a target using set
 65. Find the maximum difference between two elements using loop
+66. Find the equilibrium index of an array using loop
 
 # Stream Questions:
 1. Find the Duplicate character in String
