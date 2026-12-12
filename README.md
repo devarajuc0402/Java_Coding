@@ -73,6 +73,8 @@
 64. Find all pairs whose sum equals a target using set
 65. Find the maximum difference between two elements using loop
 66. Find the equilibrium index of an array using loop
+67. Find the leaders in an array using loop
+68. Find the maximum sum of a contiguous sub array using loop
 
 # Stream Questions:
 1. Find the Duplicate character in String
@@ -127,6 +129,9 @@
 
 # LinkedList Questions:
 1. Create Singaly List [create, display, insertAtStart, insertaAtEnd, reverse, search]
+
+#Geeks For Geeks
+1. Search Element in an array using loop
 
 
 
