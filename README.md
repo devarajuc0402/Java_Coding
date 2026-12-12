@@ -137,5 +137,6 @@
 4. Find common elements in 2 array
 5. Left rotate in an array using loop
 6. Get a character in a string using stream
+7. Replace specification character at index using loop
 
 
