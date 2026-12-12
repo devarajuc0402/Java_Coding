@@ -139,5 +139,6 @@
 6. Get a character in a string using stream
 7. Replace specification character at index using loop
 8. Reverse string using stack in stack
+9. Sort string 
 
 
