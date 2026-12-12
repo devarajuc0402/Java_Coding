@@ -133,5 +133,7 @@
 #Geeks For Geeks
 1. Search Element in an array using loop
 2. Remove duplicates in an array set
+3. Remove given element in array using stream
+4. Find common elements in 2 array
 
 
