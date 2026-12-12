@@ -135,5 +135,5 @@
 2. Remove duplicates in an array set
 3. Remove given element in array using stream
 4. Find common elements in 2 array
-
+5. Left rotate in an array using loop
 
