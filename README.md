@@ -140,5 +140,5 @@
 7. Replace specification character at index using loop
 8. Reverse string using stack in stack
 9. Sort string 
-
+10. Swap two pair of character in a string using loop
 
