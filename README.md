@@ -75,6 +75,7 @@
 66. Find the equilibrium index of an array using loop
 67. Find the leaders in an array using loop
 68. Find the maximum sum of a contiguous sub array using loop
+69. Implement LRU Cache using LinkedHashMap
 
 # Stream Questions:
 1. Find the Duplicate character in String
