@@ -76,6 +76,7 @@
 67. Find the leaders in an array using loop
 68. Find the maximum sum of a contiguous sub array using loop
 69. Implement LRU Cache using LinkedHashMap
+70. Maximum Product of a Contiguous Subarray
 
 # Stream Questions:
 1. Find the Duplicate character in String
